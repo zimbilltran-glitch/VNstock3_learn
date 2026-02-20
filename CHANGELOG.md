@@ -2,6 +2,16 @@
 
 Tất cả các thay đổi đáng chú ý của dự án **vnstock-agent-guide** sẽ được ghi lại trong tập tin này.
 
+## [Unreleased] - Thử Nghiệm Tùy Chỉnh
+
+### 🚀 Tính Năng & Cải Tiến
+
+- **Cấu hình Môi trường Vibe Coding**: Tự động hóa thiết lập .venv và cấu hình VS Code chạy bằng Python ảo.
+- **Quản lý API Key**: Chuyển API key lên cấp độ VIP, lưu trữ bảo mật qua file dotenv tại thư mục `User_/.env`.
+- **Tái cấu trúc Thư mục**: Quy hoạch toàn bộ file code thử nghiệm, kịch bản gốc vào thư mục mới `New_pro`.
+- **Phân Tích Dữ Liệu OHLCV**: Triển khai kịch bản `fetch_vn30_ohlcv.py` cào tự động và lưu trữ lịch sử giá 30 mã VN30 dưới định dạng CSV vào `New_pro/data/ohlcv/`.
+- **Phân Tích Kỹ Thuật Trực Quan**: Xây dựng kịch bản biểu đồ mẫu `vnstock_analysis_demo.py` tích hợp Candlestick, SMA20, RSI(14) bằng Plotly.
+
 ## [1.1.0] - 02/02/2026
 
 ### 🚀 Tính Năng & Cải Tiến
